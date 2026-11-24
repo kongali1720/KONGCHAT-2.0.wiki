@@ -11,6 +11,7 @@
 Welcome to the official **KONGCHAT 2.0 Wiki**, an independent open-source messaging platform initiative developed within the **KONGALI1720 Open Source Ecosystem**.
 
 KONGCHAT 2.0 aims to build a modern, flexible, secure-conscious, and extensible communication platform connecting people, communities, developers, and digital services through one unified messaging ecosystem.
+<img width="1672" height="941" alt="KONGCHAT 2 0 Neon Ecosystem" src="https://github.com/user-attachments/assets/9747ed25-5960-47bb-93c2-c2f06d925fc9" />
 
 ---
 
